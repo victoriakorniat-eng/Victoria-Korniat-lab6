@@ -1,7 +1,7 @@
 import pgPromise from 'pg-promise';
 
 const pgp = pgPromise();
-
+ 
 export const db = pgp({
   host: process.env.DB_HOST ?? 'localhost',
   port: 5432,
